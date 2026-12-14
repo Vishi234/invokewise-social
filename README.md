@@ -2,8 +2,9 @@
 
 Daily Instagram content engine for [@invokewise](https://www.instagram.com/invokewise/).
 This repo is public on purpose: Instagram's publishing API only fetches media from a public URL,
-so rendered images and reels are served from GitHub Pages at
-`https://vishi234.github.io/invokewise-social/media/<date>/...`.
+so rendered images and reels are served straight from this public repo at
+`https://raw.githubusercontent.com/Vishi234/invokewise-social/main/media/<date>/...`
+(tested 2026-12-14: JPEG carousels and MP4 reels both accepted by the API).
 
 Nothing private goes in this repo: no tokens, no customer data, no app code.
 
@@ -28,12 +29,13 @@ Nothing private goes in this repo: no tokens, no customer data, no app code.
    testimonials or fake real-customer claims (demo data is labelled DEMO), no features that don't
    exist (no GST filing, no payments), CTA "Join Free Beta", link in bio. Product name "Invokewise".
    Language line exactly "Hindi, English ya Hinglish, jaise chahein boliye". Don't market as garment-only.
-4. Render, look at the output (contact sheet), fix anything broken, commit + push, wait for Pages to serve
-   the files (HTTP 200 with the right content type).
+4. Render, look at the output (contact sheet), fix anything broken, commit + push, then check each raw URL
+   returns HTTP 200 (`curl -sI`).
 5. Publish: carousel → `instagram_create_carousel_container` with `child_image_urls` + caption, then
    `instagram_post_ig_user_media_publish`. Reel → `instagram_post_ig_user_media` with `media_type=REELS`,
    `video_url`, `cover_url`, caption, `share_to_feed=true` (and `trial_params` `SS_PERFORMANCE` while
    followers < 500 if `"trial": true`), then publish. Story → `media_type=STORIES`, `image_url` story.jpg, then publish.
+   Video containers take 1-3 minutes to reach `FINISHED` (check `status_code` with `instagram_get_ig_media`) before publishing.
 6. Append to `log.md`, tick the topic in `plan.md`, push. Report one short line in the project thread.
 7. Sundays: add a weekly review (best/worst post and why, what to change) to the thread.
 
