@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-16",
+  "format": "reel",
+  "pillar": "Dukaan ki problems",
+  "hook": "Munim ji *chhutti* pe hain.\nAb stock kaun batayega?",
+  "exchanges": [
+    {"user": "Black kurta, L size, kitne pieces bache hain?", "ai": "Black kurta, L size: *42 pieces*.", "rows": [["Godown A", "30"], ["Godown B", "12"]]},
+    {"user": "Sharma Textiles ka kya pending hai?", "ai": "*2 challans* pending, total 180 pieces.", "rows": [["CH-1042", "120 pcs"], ["CH-1047", "60 pcs"]]}
+  ],
+  "end": {"title": "Munim ki chhutti.\nAapka kaam *chalu*.", "sub": "Hindi, English ya Hinglish, jaise chahein boliye."},
+  "story": {"tag": "Naya reel", "title": "Munim ji *chhutti* pe hain?", "sub": "Stock ab bhi aapki awaaz pe."},
+  "caption": "Munim ji chhutti pe hain, aur customer phone pe stock pooch raha hai. Ab?\n\nInvokewise mein bas poochiye: \"Black kurta L size kitne bache?\" Jawab 3 second mein. Kisi register ya Excel ki zaroorat nahi.\n\nVideo mein demo data hai, aapke business mein aapka asli data hoga.\n\nAapke yahan stock kaun batata hai? Comment mein bataiye.\n\nFree beta: link bio mein.\n\n#smallbusinessindia #garmentbusiness #invokewise",
+  "trial": true
+}

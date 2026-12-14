@@ -1,0 +1,69 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="brand.css">
+<script src="mark.svg.js"></script>
+<style>
+  body{width:1080px;height:1350px;position:relative}
+  .pad{position:absolute;inset:0;padding:96px 96px 190px;display:flex;flex-direction:column}
+  .top{height:120px}
+  .grow{flex:1;display:flex;flex-direction:column;justify-content:center}
+  .end{justify-content:flex-end}
+  h1{font-size:104px;line-height:1.02;font-weight:800;letter-spacing:-3px}
+  h2{font-size:76px;line-height:1.06;font-weight:800;letter-spacing:-2px}
+  .sub{font-size:40px;line-height:1.35;margin-top:36px;opacity:.88;font-weight:400}
+  .body{font-size:40px;line-height:1.4;margin-top:32px;opacity:.92}
+  .num{width:96px;height:96px;border-radius:28px;background:var(--orange);color:#fff;font-weight:800;font-size:52px;display:flex;align-items:center;justify-content:center;margin-bottom:44px}
+  .foot{position:absolute;left:96px;right:96px;bottom:72px;display:flex;justify-content:space-between;align-items:center;font-size:30px}
+  .foot .pg{opacity:.65;font-weight:600}
+  .chat{margin-top:48px;display:flex;flex-direction:column;gap:22px}
+  .b{max-width:82%;padding:26px 32px;border-radius:32px;font-size:36px;line-height:1.35}
+  .b small{display:block;font-size:22px;letter-spacing:2px;font-weight:700;opacity:.55;margin-bottom:8px}
+  .b.u{align-self:flex-end;background:#fff;color:var(--navy);border-bottom-right-radius:10px}
+  .b.a{align-self:flex-start;background:rgba(30,27,105,.55);border:2px solid rgba(255,255,255,.22);border-bottom-left-radius:10px}
+  .cmp{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:56px}
+  .col{border-radius:36px;padding:40px 36px}
+  .col.old{background:rgba(10,37,64,.28)}
+  .col.new{background:#fff;color:var(--navy)}
+  .col h3{font-size:34px;font-weight:800;margin-bottom:24px;letter-spacing:-.5px}
+  .col.new h3{color:var(--g2)}
+  .col li{list-style:none;font-size:32px;line-height:1.35;margin-bottom:20px;padding-left:44px;position:relative}
+  .col.old li:before{content:"✕";position:absolute;left:0;color:#FCA5A5;font-weight:800}
+  .col.new li:before{content:"✓";position:absolute;left:0;color:#16A34A;font-weight:800}
+  .btn{display:inline-block;margin-top:56px;background:var(--orange);color:#fff;font-weight:800;font-size:44px;padding:30px 56px;border-radius:999px;align-self:flex-start}
+.b.a .hl{color:#FDBA74;font-weight:700}
+  .tag{display:inline-block;font-size:26px;font-weight:700;letter-spacing:3px;text-transform:uppercase;opacity:.75;margin-bottom:28px}
+  .demo{position:absolute;right:96px;top:110px;font-size:22px;opacity:.5;letter-spacing:1px}
+</style></head>
+<body><div class="bg"></div><div class="pad" id="root"></div><div class="foot" id="foot"></div>
+<script>
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const md=s=>esc(s).replace(/\*([^*]+)\*/g,'<span class="hl">$1</span>').replace(/\n/g,'<br>');
+window.renderSlide=(s,i,n)=>{
+  const r=document.getElementById('root');
+  let h=`<div class="top">${markSVG(150)}</div>`;
+  if(s.demo) h+=`<div class="demo">DEMO DATA</div>`;
+  if(s.kind==='cover'){
+    h+=`<div class="grow end">${s.tag?`<div class="tag">${esc(s.tag)}</div>`:''}<h1>${md(s.title)}</h1>${s.sub?`<div class="sub">${md(s.sub)}</div>`:''}</div>`;
+  }else if(s.kind==='point'){
+    h+=`<div class="grow">${s.n?`<div class="num">${esc(s.n)}</div>`:''}<h2>${md(s.title)}</h2>${s.body?`<div class="body">${md(s.body)}</div>`:''}`;
+    if(s.chat) h+=`<div class="chat">${s.chat.map(c=>`<div class="b ${c.who==='user'?'u':'a'}"><small>${c.who==='user'?'AAP':'INVOKEWISE'}</small>${md(c.text)}</div>`).join('')}</div>`;
+    h+=`</div>`;
+  }else if(s.kind==='compare'){
+    h+=`<div class="grow"><h2>${md(s.title)}</h2><div class="cmp">
+      <div class="col old"><h3>${esc(s.left.label)}</h3><ul>${s.left.items.map(x=>`<li>${md(x)}</li>`).join('')}</ul></div>
+      <div class="col new"><h3>${esc(s.right.label)}</h3><ul>${s.right.items.map(x=>`<li>${md(x)}</li>`).join('')}</ul></div></div></div>`;
+  }else if(s.kind==='cta'){
+    h+=`<div class="grow"><h2>${md(s.title)}</h2>${s.sub?`<div class="sub">${md(s.sub)}</div>`:''}<div class="btn">${esc(s.button||'Join Free Beta')}</div><div class="sub" style="font-size:32px">Link bio mein · @invokewise</div></div>`;
+  }
+  r.innerHTML=h;
+  document.getElementById('foot').innerHTML=`${wordmark(40)}<span class="pg">${i<n-1?(i===0?'Swipe →':`${i+1}/${n}`):''}</span>`;
+};
+// story frame (1080x1920) reuses the same styles
+window.renderStory=(s)=>{
+  document.body.style.height='1920px';
+  const r=document.getElementById('root');
+  r.style.padding='180px 96px 220px';
+  r.innerHTML=`<div class="top">${markSVG(150)}</div><div class="grow">${s.tag?`<div class="tag">${esc(s.tag)}</div>`:''}<h1 style="font-size:96px">${md(s.title)}</h1>${s.sub?`<div class="sub">${md(s.sub)}</div>`:''}<div class="btn">${esc(s.button||'Naya post dekhiye')}</div></div>`;
+  const f=document.getElementById('foot');f.style.bottom='160px';f.innerHTML=wordmark(44);
+};
+</script></body></html>

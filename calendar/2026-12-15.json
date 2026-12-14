@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15",
+  "format": "carousel",
+  "pillar": "Business tips",
+  "slides": [
+    {"kind": "cover", "tag": "Wholesale tip", "title": "Godown mein *dead stock* chhupa hai. Aise pakdiye.", "sub": "4 signs. Save kar lijiye, season end pe kaam aayega."},
+    {"kind": "point", "n": "1", "title": "60 din se ek bhi piece nahi bika", "body": "Jo design 2 mahine se hila nahi, woh ab khud nahi bikega. Usko list mein alag rakhiye."},
+    {"kind": "point", "n": "2", "title": "Ek size bikta hai, baaki nahi", "body": "M aur L khatam, S aur XXL pade hain? Agli baar size ratio badliye, poora set mat banwaiye."},
+    {"kind": "point", "n": "3", "title": "Har baar *discount* pe hi nikalta hai", "body": "Agar ek item bina discount ke nahi bikta, toh uska re-order band kijiye."},
+    {"kind": "point", "n": "4", "title": "Register aur godown ka count alag", "body": "Jab likha hua stock aur asli stock match nahi karta, dead stock wahi chhupta hai."},
+    {"kind": "point", "title": "Ye sab ek sawaal mein", "demo": true, "chat": [
+      {"who": "user", "text": "Kaunse items 60 din se nahi bike?"},
+      {"who": "ai", "text": "7 items. Sabse zyada: *Kurta set, S size*, 84 pieces."}
+    ]},
+    {"kind": "cta", "title": "Apne stock se *seedha poochiye*.", "sub": "Invokewise: AI voice assistant for your business."}
+  ],
+  "story": {"tag": "Naya post", "title": "Godown mein *dead stock* chhupa hai?", "sub": "4 signs jo har wholesaler ko pata hone chahiye."},
+  "caption": "Season khatam hone se pehle ek baar godown check kar lijiye.\n\nDead stock ke 4 signs:\n1. 60 din se ek bhi piece nahi bika\n2. Ek size bikta hai, baaki pade hain\n3. Sirf discount pe nikalta hai\n4. Register aur godown ka count match nahi karta\n\nInvokewise mein ye ek sawaal hai: \"Kaunse items 60 din se nahi bike?\" Bas boliye.\n\nSave kar lijiye. Aapke godown mein sabse zyada kya pada rehta hai? Comment mein bataiye.\n\nFree beta: link bio mein.\n\n#wholesalebusiness #inventorymanagement #invokewise"
+}
