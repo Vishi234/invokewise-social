@@ -33,8 +33,8 @@ Nothing private goes in this repo: no tokens, no customer data, no app code.
    returns HTTP 200 (`curl -sI`).
 5. Publish: carousel → `instagram_create_carousel_container` with `child_image_urls` + caption, then
    `instagram_post_ig_user_media_publish`. Reel → `instagram_post_ig_user_media` with `media_type=REELS`,
-   `video_url`, `cover_url`, caption, `share_to_feed=true` (and `trial_params` `SS_PERFORMANCE` while
-   followers < 500 if `"trial": true`), then publish. Story → `media_type=STORIES`, `image_url` story.jpg, then publish.
+   `video_url`, `cover_url`, caption, `share_to_feed=true`, then publish. Do NOT send `trial_params`: the connected app lacks that
+   permission ("Application does not have permission", 2026-12-16). Story → `media_type=STORIES`, `image_url` story.jpg, then publish.
    Video containers take 1-3 minutes to reach `FINISHED` (check `status_code` with `instagram_get_ig_media`) before publishing.
 6. Append to `log.md`, tick the topic in `plan.md`, push. Report one short line in the project thread.
 7. Sundays: add a weekly review (best/worst post and why, what to change) to the thread.
