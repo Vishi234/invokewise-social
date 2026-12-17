@@ -44,7 +44,7 @@ Weekly rhythm (IST, post at ~7:30 PM):
 - [ ] Customer-wise pending track karne ka simple tarika
 
 ### Trust and safety (carousel)
-- [ ] Preview pehle, Confirm baad mein: AI khud kuch save nahi karta
+- [x] Preview pehle, Confirm baad mein: AI khud kuch save nahi karta
 - [ ] Galti ho gayi? Bolke correct kijiye, naya preview
 - [ ] Draft challan stock nahi ghatata; Confirm ke baad hi
 - [ ] Aapka data sirf aapka: har business alag (tenant isolation, simple words)

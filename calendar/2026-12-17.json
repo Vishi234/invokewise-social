@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-17",
+  "format": "carousel",
+  "pillar": "Trust and safety",
+  "slides": [
+    {"kind": "cover", "tag": "AI pe bharosa?", "title": "AI galti karega toh? *Kuch save nahi hoga.*", "sub": "Invokewise mein har kaam pehle preview, phir aapka Confirm."},
+    {"kind": "point", "n": "1", "title": "Aap boliye", "body": "\"Rahul Traders ke naam challan bana do, 50 blue M shirts.\""},
+    {"kind": "point", "n": "2", "title": "Pehle *preview* dikhega", "demo": true, "chat": [
+      {"who": "user", "text": "Rahul Traders ke naam challan bana do, 50 blue M shirts"},
+      {"who": "ai", "text": "Preview: Rahul Traders, Blue shirt M, *50 pieces*. Confirm karein?"}
+    ]},
+    {"kind": "point", "n": "3", "title": "Galti dikhi? *Bol ke* badliye", "body": "\"Nahi, 50 nahi 40 kar do.\" Naya preview aayega. Purana kuch save nahi hua."},
+    {"kind": "point", "n": "4", "title": "Aapka *Confirm*, tabhi save", "body": "Confirm se pehle stock nahi ghatata, challan final nahi hota. Faisla hamesha aapka."},
+    {"kind": "compare", "title": "Register vs Invokewise", "left": {"label": "Register", "items": ["Galti baad mein pata chalti", "Kaata-peeti, confusion", "Stock alag, likha alag"]}, "right": {"label": "Invokewise", "items": ["Save se pehle preview", "Bol ke correction", "Confirm ke baad hi stock update"]}},
+    {"kind": "cta", "title": "AI kaam karega. *Faisla aapka.*", "sub": "Hindi, English ya Hinglish, jaise chahein boliye."}
+  ],
+  "story": {"tag": "Naya post", "title": "AI galti karega toh? *Kuch save nahi hoga.*", "sub": "Preview pehle, Confirm baad mein."},
+  "caption": "\"AI pe bharosa kaise karein? Galat challan ban gaya toh?\"\n\nYe sawaal sabse pehle aata hai. Isliye Invokewise mein AI khud kuch save nahi karta.\n\n1. Aap boliye\n2. Preview dekhiye\n3. Galti ho toh bol ke badliye, naya preview aayega\n4. Aapke Confirm ke baad hi challan bane aur stock update ho\n\nFaisla hamesha aapka.\n\nAapko AI tools mein sabse zyada kis baat ka darr lagta hai? Comment mein bataiye.\n\nFree beta: link bio mein.\n\n#smallbusinessindia #wholesalebusiness #invokewise"
+}
