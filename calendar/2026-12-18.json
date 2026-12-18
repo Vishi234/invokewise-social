@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "format": "reel",
+  "pillar": "Ask it anything",
+  "hook": "Kaunsa maal *khatam* hone wala hai?\nCustomer se pehle aapko pata ho.",
+  "exchanges": [
+    {"user": "Kaunse items 20 se kam bache hain?", "ai": "*4 items* 20 se kam hain.", "rows": [["White shirt, L", "8"], ["Black kurta, M", "12"], ["Blue jeans, 32", "15"], ["Red saree", "18"]]},
+    {"user": "White shirt L ka last challan kab gaya?", "ai": "Kal, *Gupta Garments* ko, 40 pieces."}
+  ],
+  "end": {"title": "Stock khatam hone se *pehle* pata chalega.", "sub": "Hindi, English ya Hinglish, jaise chahein boliye."},
+  "story": {"tag": "Naya reel", "title": "Kaunsa maal *khatam* hone wala hai?", "sub": "Ek sawaal, poori list."},
+  "caption": "Customer order deta hai, aur tab pata chalta hai ki maal khatam hai. Sabke saath hua hai.\n\nInvokewise mein bas poochiye: \"Kaunse items 20 se kam bache hain?\" Poori list turant. Phir poochiye kis customer ko last gaya.\n\nVideo mein demo data hai, aapke business mein aapka asli data hoga.\n\nAapke business mein sabse jaldi kaunsa item khatam hota hai? Comment mein bataiye.\n\nFree beta: link bio mein.\n\n#inventorymanagement #wholesalebusiness #invokewise"
+}

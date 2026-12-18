@@ -15,7 +15,7 @@ Weekly rhythm (IST, post at ~7:30 PM):
 ## Topic queue (next first; the daily run takes the first unused one for that day's pillar, then ticks it)
 
 ### Ask it anything (reel)
-- [ ] Low stock alert: "Kaunse items 20 se kam bache hain?"
+- [x] Low stock alert: "Kaunse items 20 se kam bache hain?"
 - [ ] Customer pending: "Gupta Garments ka kitna maal pending hai?"
 - [ ] Colour + size: "Red saree, free size, kitni hain?"
 - [ ] Challan by voice: "Rahul Traders ke naam challan bana do, 50 blue M shirts" → preview → Confirm
