@@ -36,6 +36,8 @@ Nothing private goes in this repo: no tokens, no customer data, no app code.
    `video_url`, `cover_url`, caption, `share_to_feed=true`, then publish. Do NOT send `trial_params`: the connected app lacks that
    permission ("Application does not have permission", 2026-12-16). Story → `media_type=STORIES`, `image_url` story.jpg, then publish.
    Video containers take 1-3 minutes to reach `FINISHED` (check `status_code` with `instagram_get_ig_media`) before publishing.
+   If a create or publish call errors or times out, list recent media before retrying: a timed-out publish may still
+   have gone live. Never publish twice.
 6. Append to `log.md`, tick the topic in `plan.md`, push. Report one short line in the project thread.
 7. Sundays: add a weekly review (best/worst post and why, what to change) to the thread.
 
