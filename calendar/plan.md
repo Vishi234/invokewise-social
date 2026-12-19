@@ -26,7 +26,7 @@ Weekly rhythm (IST, post at ~7:30 PM):
 
 ### Dukaan ki problems (reel)
 - [x] Munim ji chhutti pe hain (2026-12-16)
-- [ ] Customer phone pe, stock register godown mein
+- [x] Customer phone pe, stock register godown mein
 - [ ] Challan book khatam, customer wait kar raha hai
 - [ ] "Excel kisne banaya tha? Password kya hai?"
 - [ ] Season end: godown mein kya pada hai, kisi ko nahi pata

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-19",
+  "format": "reel",
+  "pillar": "Dukaan ki problems",
+  "hook": "Customer *phone* pe hai.\nStock register godown mein.",
+  "exchanges": [
+    {"user": "Pink anarkali, XL size, kitne hain?", "ai": "Pink anarkali, XL: *26 pieces*.", "rows": [["Godown A", "20"], ["Shop", "6"]]},
+    {"user": "Aur L size?", "ai": "L size: *9 pieces*, sab shop pe."}
+  ],
+  "end": {"title": "Customer ko *hold* pe mat rakhiye.", "sub": "Hindi, English ya Hinglish, jaise chahein boliye."},
+  "story": {"tag": "Naya reel", "title": "Customer *phone* pe, register godown mein?", "sub": "Jawab ab aapki awaaz pe."},
+  "caption": "\"Ek minute, hold kijiye, godown se pata karke batata hoon.\"\n\nAur customer ka phone kat jaata hai.\n\nInvokewise mein phone pe baat karte karte poochiye: \"Pink anarkali XL kitne hain?\" Jawab turant, godown aur shop dono ka.\n\nVideo mein demo data hai, aapke business mein aapka asli data hoga.\n\nAapke customer kitni der hold pe rehte hain? Comment mein bataiye.\n\nFree beta: link bio mein.\n\n#garmentbusiness #smallbusinessindia #invokewise"
+}
