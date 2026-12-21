@@ -9,3 +9,5 @@
 | 2026-12-16 | Reel + Story | Munim ji chhutti pe hain | https://www.instagram.com/reel/DhAvdn3ucqq/ | auto run; trial reel refused by API permissions, posted as normal reel |
 | 2026-12-17 | Carousel + Story | Preview pehle, Confirm baad mein | https://www.instagram.com/p/DhDUTiSoeFn/ | auto run |
 | 2026-12-18 | Reel + Story | Low stock alert | https://www.instagram.com/reel/DhF5PM4h6Bg/ | auto run; publish call timed out but post went live once (checked media list) |
+| 2026-12-19 | Reel | Customer phone pe, register godown mein | https://www.instagram.com/reel/DhId-Iqhyav/ | auto run; run cut off after publish, story skipped |
+| 2026-12-20 | (missed) | Sunday carousel not posted | - | run did not execute; not back-filled |
