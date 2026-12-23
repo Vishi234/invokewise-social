@@ -11,3 +11,4 @@
 | 2026-12-18 | Reel + Story | Low stock alert | https://www.instagram.com/reel/DhF5PM4h6Bg/ | auto run; publish call timed out but post went live once (checked media list) |
 | 2026-12-19 | Reel | Customer phone pe, register godown mein | https://www.instagram.com/reel/DhId-Iqhyav/ | auto run; run cut off after publish, story skipped |
 | 2026-12-20 | (missed) | Sunday carousel not posted | - | run did not execute; not back-filled |
+| 2026-12-23 | Image | Shaheedi Diwas: Vadde Sahibzade | https://www.instagram.com/p/DhSym5WIR7D/ | 7:30 PM IST; Facebook https://www.facebook.com/122100799209590763/posts/122102383533590763 |
