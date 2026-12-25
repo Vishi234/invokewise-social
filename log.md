@@ -12,3 +12,4 @@
 | 2026-12-19 | Reel | Customer phone pe, register godown mein | https://www.instagram.com/reel/DhId-Iqhyav/ | auto run; run cut off after publish, story skipped |
 | 2026-12-20 | (missed) | Sunday carousel not posted | - | run did not execute; not back-filled |
 | 2026-12-23 | Image | Shaheedi Diwas: Vadde Sahibzade | https://www.instagram.com/p/DhSym5WIR7D/ | 7:30 PM IST; Facebook https://www.facebook.com/122100799209590763/posts/122102383533590763 |
+| 2026-12-25 | Image | Christmas | https://www.instagram.com/p/DhW3eQ1jY6o/ | 9:30 AM IST; Facebook https://www.facebook.com/122100799209590763/posts/122103690609590763 |
